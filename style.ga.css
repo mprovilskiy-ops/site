@@ -1,0 +1,13 @@
+#status-label {
+    white-space: pre-line;
+    font-size: 170%;
+}
+#msg {
+    margin-top: 750px;
+    margin-left: 100px;
+    text-align: center;
+    font-size: 170%;
+}
+body {
+    background-color: white;
+}
