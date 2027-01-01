@@ -11,7 +11,7 @@ if (weapon.includes("katana")) {
 console.log(weapon)
 
 setTimeout(function() {
-    document.title = "<3"
+    document.title = "minecraft sniff sniff"
 },2000)
 
 let ninjas = document.querySelectorAll('.ninja')
@@ -29,13 +29,34 @@ document.addEventListener("keydown", function(event) {
         advancements.append(advancement)
     }
 })
-statusLabel.textContent = "Kto i w jaki sposob umrze podczas najblijszego grania w minecraft razem <3 \n (to bedzie pokazane wiadomoscia z czatu)"
-let DeathMsg = ["[thelenmem] został zabity przez [Renin]","[thelenmem] został zabity przez [zombie]","[thelenmem] został zastrzelony przez [BOSpro100]","[thelenmem] utonął","[thelenmem] został zastrzelony przez [BOSpro100] podczas ucieczki przed [Renin]","[Renin] próbował pływać w lawie podczas ucieczki przed [Warden]","[Renin] został zmieciony przez dźwiękowy grom Wardena","[Renin] zginął, próbując zranić [thelenmem]", "[Renin] zginął, próbując zranić [BOSpro100]"
-    ,"[Renin] został zastrzelony przez [BOSpro100] podczas ucieczki przed [thelenmem]","[thelenmem] nadział się na stalagmit","[thelenmem] został wysadzony przez [Renin]\n[BOSpro100] został wysadzony przez [Renin]"
-    ,"[thelenmem] umarł z głodu\n[Renin] umarł z głodu\n[BOSpro100] umarł z głodu", "[BOSpro100] został rażony piorunem","[Renin] spadł z wysokiego miejsca podczas ucieczki przed [thelenmem]"
+let DeathMsgs = [
+    "images/1.png",
+    "images/2.png",
+    "images/3.png",
+    "images/4.png",
+    "images/5.png",
+    "images/6.png",
+    "images/7.png",
+    "images/8.png",
+    "images/9.png",
+    "images/10.png",
+    "images/11.png",
+    "images/12.png",
+    "images/13.png",
+    "images/14.png",
+    "images/15.png"
 ]
 let image = document.getElementById("btn")
+let imgPlace = document.getElementById("place")//for img
+imgPlace.src = "images/first.png"
+
+image.addEventListener("mouseenter",function() {
+    image.style.transform = "scale(1.03)"
+})
+image.addEventListener("mouseleave",function() {
+    image.style.transform = "scale(1)"
+})
 image.addEventListener("click",function() {
-    let random = DeathMsg[Math.floor(Math.random() * DeathMsg.length)];
-    statusLabel.textContent = random
+    let random = DeathMsgs[Math.floor(Math.random() * DeathMsgs.length)];
+    imgPlace.src = random
 })
